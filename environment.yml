@@ -1,0 +1,19 @@
+name: htp-yield
+channels:
+  - conda-forge
+dependencies:
+  - matplotlib
+  - numpy
+  - scikit-learn
+  - seaborn
+  - pandas
+  - python=3.10
+  - pip
+  - requests
+  - ruff
+  - pip:
+    - python-dotenv
+    - mkdocs
+    - -e .
+
+prefix: "/opt/miniconda3/envs/htp-yield"
