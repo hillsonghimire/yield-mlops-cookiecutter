@@ -1,0 +1,23 @@
+artifact_path: /Users/hillson/Projects/MLOps/HTP-YILED-MODEL/htp-yield-model/mlruns/1/models/m-062c9b4ec93f45a0a2aa4fbf6b857a47/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.10.20
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-062c9b4ec93f45a0a2aa4fbf6b857a47
+model_size_bytes: 4159271
+model_uuid: m-062c9b4ec93f45a0a2aa4fbf6b857a47
+prompts: null
+run_id: 35244a0d47e9482691245b76d16eb9cf
+utc_time_created: '2026-06-20 18:30:48.794828'
